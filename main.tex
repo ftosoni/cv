@@ -809,7 +809,18 @@ Three-month stay at the laboratory directed by Prof.~\href{https://users.dcc.uch
 \newcommand{\yr}[1]{\smallskip{\normalsize\textbf{\textcolor{accent}{#1}}}\par\smallskip}
 \newcommand{\tinv}{\,\textcolor{accent}{\footnotesize[invited]}}
 \newcommand{\tvir}{\,\textcolor{body!60}{\footnotesize[virtual]}}
+\newcommand{\tupc}{\,\textcolor{body!60}{\footnotesize[upcoming]}}
 \newenvironment{talklist}{\begin{itemize}[leftmargin=1.3em, itemsep=3pt, topsep=1pt, parsep=0pt]}{\end{itemize}}
+
+% Scheduled talks: drop \tupc and add slides/video links once they have been given.
+\yr{2027}
+\begin{talklist}
+  \ifshortcv\else% 7-minute lightning talk: full CV only
+  \item \textbf{30--31 Jan}\enspace \textit{``Computing on compressed archives: GPU linear algebra over the Software Heritage graph and Wikidata''} (lightning talk) --- FOSDEM 2027, Archives, Libraries, and Digital Memory track, Brussels, Belgium.\tupc\ {\footnotesize(\href{https://fosdem.org/2027/}{\faGlobe\,website})}
+  \fi
+
+  \item \textbf{24--25 Jan}\enspace \textit{``Streaming Right Multiplication over Grammar-Compressed Matrices: A Memory-Bounded GPU Engine for Genotype and Graph Data''} --- ALENEX 2027, Philadelphia, PA, USA. Joint with G.~Mencagli (c5).\tupc\ {\footnotesize(\href{https://www.siam.org/conferences-events/siam-conferences/alenex27/}{\faGlobe\,website})}
+\end{talklist}
 
 \yr{2026}
 \begin{talklist}
